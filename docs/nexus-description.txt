@@ -1,0 +1,41 @@
+[size=4][b]Description[/b][/size]
+[color=#D4D4D8]Mod for Squirrel With A Gun. Adds half side-by-side stereo 3D (for 3D TVs, projectors and VR players in SBS mode) and a 1st person camera.[/color]
+
+[size=4][b]Features[/b][/size]
+[color=#D4D4D8][list]
+[*][b]3D (half SBS):[/b] toggle in [b]Options > Graphics > 3D[/b] or with [b]F8[/b]. Each eye gets its own render, with full lighting, shadows and TAA. The squirrel sits at screen depth, and the HUD and menus show in both eyes.
+[*][b]1st person:[/b] press [b]L1[/b] (or [b]V[/b]) to switch cameras. L1 is unused in the default controls.
+[*]See from the squirrel's eyes and look up to 80°. The body is hidden but still casts a shadow.
+[*]Works while climbing trees and people, and in the car, drone, boat and tank (from the driver's seat).
+[*]Cutscenes and the sniper scope use the game's camera.
+[/list][/color]
+
+[size=4][b]Requirements[/b][/size]
+[color=#D4D4D8][url=https://github.com/UE4SS-RE/RE-UE4SS]UE4SS[/url] (experimental build [b]560411f1[/b]). It's included in the [b]with-UE4SS[/b] download, so you don't need to get it separately.[/color]
+
+[size=4][b]Installation[/b][/size]
+[color=#D4D4D8][list=1]
+[*]Download the [b]with-UE4SS[/b] file. If you already have UE4SS (for example from Call Drone), download the mod-only file instead.
+[*]Extract it into the game folder, the one with [b]SquirrelGun.exe[/b]. On Steam: right-click the game > [b]Manage[/b] > [b]Browse local files[/b].
+[*]Turn on [b]3D[/b] in the game, then set your display to half SBS.
+[/list][/color]
+
+[size=4][b]Settings[/b][/size]
+[color=#D4D4D8]Settings are in [b]SquirrelGun\Binaries\Win64\ue4ss\Mods\SBS3D\settings.ini[/b] and apply while the game runs:
+[list]
+[*][b]ToggleKey[/b] (F8) and [b]CameraKey[/b] (V)
+[*][b]Depth[/b]: eye separation, 0.02 to 0.06
+[*][b]Convergence[/b]: distance at screen depth, 0 = the squirrel
+[*][b]SwapEyes[/b]: if the depth looks inverted
+[*][b]UIDepth[/b]: 0 puts the HUD at the screen, small values bring it forward
+[/list][/color]
+
+[size=4][b]Known limitations[/b][/size]
+[color=#D4D4D8][list]
+[*]Untested in 1st person: aiming and shooting, climbing people, swimming, the boat, the tank, and custom control profiles.
+[*]Untested with 3D on: using the mouse in menus.
+[*]Loading-screen movies show flat in each eye.
+[/list][/color]
+
+[size=4][b]Uninstall[/b][/size]
+[color=#D4D4D8]Delete [b]ue4ss\Mods\SBS3D[/b]. To remove UE4SS too, delete [b]dwmapi.dll[/b] and the [b]ue4ss[/b] folder, but only if no other UE4SS mod is installed. The mod changes no game files.[/color]
