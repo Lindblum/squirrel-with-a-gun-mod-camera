@@ -1,0 +1,12 @@
+# Build output
+dist/
+native/obj/
+__pycache__/
+*.pyc
+
+# Third-party binaries (UE4SS release, unpacked from third_party/UE4SS.zip)
+third_party/
+
+.vs/
+*.user
+.claude/settings.local.json
