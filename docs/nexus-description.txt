@@ -39,3 +39,6 @@
 
 [size=4][b]Uninstall[/b][/size]
 [color=#D4D4D8]Delete [b]ue4ss\Mods\SBS3D[/b]. To remove UE4SS too, delete [b]dwmapi.dll[/b] and the [b]ue4ss[/b] folder, but only if no other UE4SS mod is installed. The mod changes no game files.[/color]
+
+[size=4][b]Source[/b][/size]
+[color=#D4D4D8][url=https://github.com/Lindblum/squirrel-with-a-gun-mod-camera]github.com/Lindblum/squirrel-with-a-gun-mod-camera[/url][/color]
