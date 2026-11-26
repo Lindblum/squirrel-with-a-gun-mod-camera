@@ -1,4 +1,4 @@
-# Squirrel With A Gun – 3D (SBS) & 1st Person
+# Squirrel With A Gun – Camera Modes & 3D
 
 A UE4SS mod that adds half side-by-side stereo 3D (for 3D TVs, projectors and VR players in SBS mode) and a 1st person camera.
 
